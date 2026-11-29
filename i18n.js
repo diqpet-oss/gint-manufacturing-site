@@ -74,8 +74,14 @@
     "Development history": "发展历程",
     "A long view of manufacturing.": "以长期视角做制造。",
     "Platforms ready for your market.": "面向你所在市场的产品平台。",
+    "Cup platforms ready for your market.": "面向市场的杯子产品平台。",
     Coolers: "保温箱",
     Drinkware: "饮水器具",
+    "Cups & Tumblers": "杯子与随行杯",
+    "Insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
+      "适用于批发及 ODM/OEM 项目的保温杯、随行杯和办公杯。",
+    "Explore insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
+      "探索适用于批发及 ODM/OEM 项目的保温杯、随行杯和办公杯。",
     "Coffee Carafe": "咖啡壶",
     "Food Storage": "食物储存",
     "Glass Lined Flask": "玻璃内胆保温瓶",
@@ -137,6 +143,8 @@
     "30 products": "30 个产品",
     "Product systems": "产品体系",
     "for everyday use.": "服务日常使用。",
+    "Explore our cup and tumbler collection. Every range can be adapted for private label, color, packaging and channel-specific requirements.":
+      "探索我们的杯子与随行杯系列，每个系列均可按自有品牌、颜色、包装和渠道要求调整。",
     "Explore representative platforms across five categories. Every range can be adapted for private label, color, packaging and channel-specific requirements.":
       "浏览五大品类的代表性产品平台，每个系列均可根据自有品牌、颜色、包装和渠道要求调整。",
     "A manufacturing story": "一段制造历程",
@@ -217,6 +225,7 @@
     "Close article": "关闭文章",
     "Close inquiry form": "关闭询盘表单",
     "Search tumblers, coolers, carafes...": "搜索保温杯、保温箱、咖啡壶……",
+    "Search cups, mugs and tumblers...": "搜索杯子、办公杯和随行杯……",
     "SEARCH THE GINT PRODUCT LIBRARY": "搜索 GINT 产品库",
     "Manufacturing partner": "制造合作伙伴",
     Model: "型号",
@@ -441,8 +450,14 @@
     "Development history": "성장 과정",
     "A long view of manufacturing.": "긴 시각으로 바라보는 제조.",
     "Platforms ready for your market.": "시장에 바로 적용할 수 있는 제품 플랫폼.",
+    "Cup platforms ready for your market.": "시장에 맞춘 컵 제품 플랫폼.",
     Coolers: "쿨러",
     Drinkware: "드링크웨어",
+    "Cups & Tumblers": "컵 & 텀블러",
+    "Insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
+      "도매 및 ODM/OEM 프로그램을 위한 보온 컵, 텀블러, 사무용 머그입니다.",
+    "Explore insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
+      "도매 및 ODM/OEM 프로그램을 위한 보온 컵, 텀블러, 사무용 머그를 살펴보세요.",
     "Coffee Carafe": "커피 카라페",
     "Food Storage": "식품 보관",
     "Glass Lined Flask": "유리 진공 보온병",
@@ -504,6 +519,8 @@
     "30 products": "30개 제품",
     "Product systems": "제품 시스템",
     "for everyday use.": "일상 사용을 위해.",
+    "Explore our cup and tumbler collection. Every range can be adapted for private label, color, packaging and channel-specific requirements.":
+      "컵과 텀블러 컬렉션을 살펴보세요. 각 시리즈는 PB, 색상, 포장 및 채널 요구 사항에 맞게 조정할 수 있습니다.",
     "Explore representative platforms across five categories. Every range can be adapted for private label, color, packaging and channel-specific requirements.":
       "5개 카테고리의 대표 플랫폼을 살펴보세요. 모든 제품군은 PB, 컬러, 패키징과 채널별 요구에 맞게 조정할 수 있습니다.",
     "A manufacturing story": "제조의 이야기",
@@ -584,6 +601,7 @@
     "Close article": "기사 닫기",
     "Close inquiry form": "문의 양식 닫기",
     "Search tumblers, coolers, carafes...": "텀블러, 쿨러, 카라페 검색...",
+    "Search cups, mugs and tumblers...": "컵, 머그, 텀블러 검색...",
     "SEARCH THE GINT PRODUCT LIBRARY": "GINT 제품 라이브러리 검색",
     "Manufacturing partner": "제조 파트너",
     Model: "모델",
@@ -754,6 +772,10 @@
     "GINT | Drinkware, Coolers & Custom Manufacturing": {
       "zh-CN": "GINT | 饮水器具、保温箱与定制制造",
       ko: "GINT | 드링크웨어, 쿨러 및 맞춤 제조",
+    },
+    "GINT | Cups, Tumblers & Custom Manufacturing": {
+      "zh-CN": "GINT | 杯子、随行杯与定制制造",
+      ko: "GINT | 컵, 텀블러 및 맞춤 제조",
     },
     "Products | GINT Manufacturing": {
       "zh-CN": "产品中心 | GINT 制造",

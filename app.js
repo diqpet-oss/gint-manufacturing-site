@@ -26,11 +26,11 @@
       <div class="topbar">
         <div class="container topbar-inner">
           <div class="top-contact">
-            <span>${icons.phone}<a href="tel:+8657186637355">+86-571-8663-7355</a></span>
-            <span>${icons.mail}<a href="mailto:sales01@gint.cc">sales01@gint.cc</a></span>
+            <span>${icons.phone}<a href="tel:+8615151005188">15151005188</a></span>
+            <span>${icons.mail}<a href="mailto:sales@gintcup.com">sales@gintcup.com</a></span>
           </div>
           <div class="top-links">
-            <a href="https://api.whatsapp.com/send?phone=8615770567351" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://api.whatsapp.com/send?phone=8615151005188" target="_blank" rel="noopener">WhatsApp</a>
             <details class="language-menu">
               <summary data-language-label>English ▾</summary>
               <div class="language-options">
@@ -48,7 +48,7 @@
             <img src="assets/images/web/logo-main.webp" alt="Gint" width="43" height="43">
             <span class="logo-copy">
               <strong>GINT</strong>
-              <span>Drinkware &amp; cooling solutions</span>
+              <span>Cups &amp; Tumblers</span>
             </span>
           </a>
           <nav class="main-nav" aria-label="Primary navigation">
@@ -60,7 +60,7 @@
                   <div class="mega-intro">
                     <p class="eyebrow">Product portfolio</p>
                     <h2>Made for daily use, built for global programs.</h2>
-                    <p>Explore drinkware, cooling and food-storage platforms across five core categories.</p>
+                    <p>Explore insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.</p>
                     <a class="text-link" href="products.html">View all products ${icons.arrow}</a>
                   </div>
                   <div class="mega-links">
@@ -122,8 +122,8 @@
           <div class="footer-column footer-contact">
             <h3>Get in touch</h3>
             <p>No. 1389, Xinggang Road, Dushangang Town, Pinghu, Zhejiang, China</p>
-            <p><a href="mailto:sales01@gint.cc">sales01@gint.cc</a></p>
-            <p><a href="tel:+8615770567351">+86-157-7056-7351</a></p>
+            <p><a href="mailto:sales@gintcup.com">sales@gintcup.com</a></p>
+            <p><a href="tel:+8615151005188">15151005188</a></p>
             <div class="footer-social">
               <a href="https://www.linkedin.com/company/zhejiang-gint-vacuum-flask-technology-co-ltd/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
               <a href="https://www.instagram.com/gintstar73" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
@@ -166,7 +166,7 @@
           <button class="close-button" type="button" data-close-search aria-label="Close search">${icons.close}</button>
         </div>
         <form class="search-form" role="search">
-          <input type="search" data-search-input placeholder="Search tumblers, coolers, carafes..." aria-label="Search products" autocomplete="off">
+          <input type="search" data-search-input placeholder="Search cups, mugs and tumblers..." aria-label="Search products" autocomplete="off">
         </form>
         <div class="search-results" data-search-results></div>
       </section>
@@ -255,7 +255,7 @@
     });
   }
 
-  function renderHomeProducts(categoryId = "coolers") {
+  function renderHomeProducts(categoryId = "drinkware") {
     const container = $("[data-home-products]");
     if (!container) return;
     const products = data.products.filter((product) => product.category === categoryId).slice(0, 6);

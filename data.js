@@ -423,3 +423,21 @@ window.GINT_DATA = {
     },
   ],
 };
+
+(() => {
+  const cupCategory = window.GINT_DATA.categories.find(
+    (category) => category.id === "drinkware",
+  );
+  if (cupCategory) {
+    cupCategory.name = "Cups & Tumblers";
+    cupCategory.short =
+      "Insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.";
+  }
+
+  window.GINT_DATA.categories = window.GINT_DATA.categories.filter(
+    (category) => category.id === "drinkware",
+  );
+  window.GINT_DATA.products = window.GINT_DATA.products.filter(
+    (product) => product.category === "drinkware",
+  );
+})();
