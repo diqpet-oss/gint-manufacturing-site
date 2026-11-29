@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173f52">
+    <meta name="description" content="GINT product detail and OEM/ODM inquiry page.">
+    <title>Product Detail | GINT</title>
+    <link rel="icon" href="assets/images/web/logo-main.webp" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-site-header></div>
+
+    <main id="main">
+      <section class="product-detail-page">
+        <div class="container">
+          <nav class="breadcrumbs product-breadcrumb" data-product-breadcrumb aria-label="Breadcrumb"></nav>
+          <div data-product-detail></div>
+        </div>
+      </section>
+      <section class="closing-cta">
+        <div class="container closing-inner">
+          <div class="closing-copy">
+            <h2>Need this product adapted for your market?</h2>
+            <p>We can discuss materials, colors, logo application, packaging, accessories and target quantity.</p>
+          </div>
+          <button class="button button--light" type="button" data-open-inquiry>
+            Start an inquiry
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div data-site-footer></div>
+  </body>
+</html>

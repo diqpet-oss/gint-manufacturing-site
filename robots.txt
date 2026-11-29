@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add the final production domain and sitemap after deployment.

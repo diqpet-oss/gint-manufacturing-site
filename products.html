@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173f52">
+    <meta
+      name="description"
+      content="Explore GINT insulated drinkware, coolers, coffee carafes, food storage and glass-lined vacuum flasks for wholesale and ODM/OEM programs."
+    >
+    <title>Products | GINT Manufacturing</title>
+    <link rel="icon" href="assets/images/web/logo-main.webp" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-site-header></div>
+
+    <main id="main">
+      <section class="page-hero page-hero--products">
+        <div class="container page-hero-inner">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Products</span>
+          </nav>
+          <h1>Product systems<br>for everyday use.</h1>
+          <p>
+            Explore representative platforms across five categories. Every range can be adapted
+            for private label, color, packaging and channel-specific requirements.
+          </p>
+        </div>
+      </section>
+
+      <div class="container filter-toolbar">
+        <div class="category-tabs" role="group" aria-label="Filter products by category">
+          <button class="category-tab is-active" type="button" data-product-filter="all" aria-pressed="true">All products</button>
+          <button class="category-tab" type="button" data-product-filter="coolers" aria-pressed="false">Coolers</button>
+          <button class="category-tab" type="button" data-product-filter="drinkware" aria-pressed="false">Drinkware</button>
+          <button class="category-tab" type="button" data-product-filter="coffee-carafe" aria-pressed="false">Coffee Carafe</button>
+          <button class="category-tab" type="button" data-product-filter="food-storage" aria-pressed="false">Food Storage</button>
+          <button class="category-tab" type="button" data-product-filter="glass-lined" aria-pressed="false">Glass Lined Flask</button>
+        </div>
+        <span class="product-count" data-product-count>30 products</span>
+      </div>
+
+      <section class="container products-page-grid" aria-label="Product catalog">
+        <div class="product-grid" data-products-grid></div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container category-intro">
+          <div>
+            <p class="eyebrow">Product development</p>
+            <h2 data-filter-title>One library, many market positions.</h2>
+          </div>
+          <div>
+            <p data-filter-copy>
+              Use these platforms as a starting point for product selection. Our team can support
+              material, finish, packaging and accessory changes based on target price, market and volume.
+            </p>
+            <button class="button" type="button" data-open-inquiry style="margin-top: 24px">
+              Discuss your product brief
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-site-footer></div>
+    <noscript>Product filtering requires JavaScript.</noscript>
+  </body>
+</html>
