@@ -3,7 +3,7 @@ window.GINT_DATA = {
     {
       "id": "drinkware",
       "name": "Cups & Tumblers",
-      "short": "Six cup and tumbler series from the current product library, including pure titanium and stainless steel."
+      "short": "Eight cup and tumbler series from the current product library, including pure titanium and stainless steel."
     }
   ],
   "products": [
@@ -125,6 +125,46 @@ window.GINT_DATA = {
         "gint-titanium-600-main-detail-1",
         "gint-titanium-600-main-detail-2",
         "gint-titanium-600-main-detail-3"
+      ]
+    },
+    {
+      "id": "gint-coffee-480",
+      "name": "480ml Slide-Lid Vacuum Coffee Tumbler",
+      "model": "Series 07",
+      "capacity": "480 ml",
+      "material": "Stainless steel vacuum body",
+      "image": "gint-coffee-480-main",
+      "badges": [
+        "480 ml",
+        "Slide lid",
+        "Hidden handle"
+      ],
+      "description": "A 480 ml vacuum coffee tumbler with a sliding drink lid, a clean tapered body and a hidden metal carry handle.",
+      "category": "drinkware",
+      "detailImages": [
+        "gint-coffee-480-main-detail-1",
+        "gint-coffee-480-main-detail-2",
+        "gint-coffee-480-main-detail-3"
+      ]
+    },
+    {
+      "id": "gint-colour-480",
+      "name": "480ml Four-Colour Stainless Steel Tumbler",
+      "model": "Series 08",
+      "capacity": "480 ml",
+      "material": "316L inner / 304 outer stainless steel",
+      "image": "gint-colour-480-main",
+      "badges": [
+        "480 ml",
+        "316L inner",
+        "4 colours"
+      ],
+      "description": "A 480 ml vacuum tumbler offered in snow white, mint green, coral pink and volcanic black, with a 316L inner and 304 outer shell.",
+      "category": "drinkware",
+      "detailImages": [
+        "gint-colour-480-main-detail-1",
+        "gint-colour-480-main-detail-2",
+        "gint-colour-480-main-detail-3"
       ]
     }
   ]
