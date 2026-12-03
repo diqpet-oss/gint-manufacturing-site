@@ -82,12 +82,15 @@
       "面向保温杯、随行杯与纯钛饮水产品的制造伙伴，提供 ODM/OEM 开发、自有模具和全球供应经验。",
     "6 Series": "6 个系列",
     "8 Series": "8 个系列",
+    "10 Products": "10 款产品",
     "Cup and tumbler collection": "杯子与随行杯产品系列",
     "GINT began as a small workshop in a Jiangnan town and grew into an integrated manufacturer of insulated cups, tumblers and titanium drinkware. The business has developed through category expansion, factory investment and continuous learning from customers and international markets.":
       "GINT 从江南小镇的一间小型工坊起步，发展成为集保温杯、随行杯与纯钛饮水产品于一体的制造商。公司通过品类拓展、工厂投入以及持续学习客户与国际市场需求不断成长。",
     "Six cup and tumbler series for premium and everyday programs": "面向高端与日常使用的 6 个杯具系列",
     "Eight cup and tumbler series from the current product library, including pure titanium and stainless steel.":
       "当前产品库中的 8 个杯具系列，包括纯钛与不锈钢款式。",
+    "Ten cup and tumbler products from the current product library, including pure titanium and stainless steel.":
+      "当前产品库中的 10 款杯具产品，包括纯钛与不锈钢款式。",
     "Cup and tumbler series": "杯子与随行杯系列",
     "From early manufacturing experience to vacuum drinkware and specialist cup development, each phase added capabilities that still support the business today.":
       "从早期制造经验到真空饮水产品与专业杯具开发，每个阶段积累的能力至今仍支撑公司发展。",
@@ -489,12 +492,15 @@
       "보온 컵, 텀블러, 티타늄 드링크웨어를 위한 제조 파트너로 ODM/OEM 개발, 자체 금형, 글로벌 공급 경험을 제공합니다.",
     "6 Series": "6개 시리즈",
     "8 Series": "8개 시리즈",
+    "10 Products": "10개 제품",
     "Cup and tumbler collection": "컵 & 텀블러 컬렉션",
     "GINT began as a small workshop in a Jiangnan town and grew into an integrated manufacturer of insulated cups, tumblers and titanium drinkware. The business has developed through category expansion, factory investment and continuous learning from customers and international markets.":
       "GINT는 중국 장난 지역의 작은 공방에서 시작해 보온 컵, 텀블러, 티타늄 드링크웨어를 아우르는 통합 제조 기업으로 성장했습니다. 제품 카테고리 확장, 공장 투자, 고객과 글로벌 시장에 대한 지속적인 학습을 통해 발전해 왔습니다.",
     "Six cup and tumbler series for premium and everyday programs": "프리미엄 및 일상용 컵·텀블러 6개 시리즈",
     "Eight cup and tumbler series from the current product library, including pure titanium and stainless steel.":
       "순수 티타늄과 스테인리스 제품을 포함한 현재 제품 라이브러리의 컵·텀블러 8개 시리즈입니다.",
+    "Ten cup and tumbler products from the current product library, including pure titanium and stainless steel.":
+      "순수 티타늄과 스테인리스 제품을 포함한 현재 제품 라이브러리의 컵·텀블러 10개 제품입니다.",
     "Cup and tumbler series": "컵 & 텀블러 시리즈",
     "From early manufacturing experience to vacuum drinkware and specialist cup development, each phase added capabilities that still support the business today.":
       "초기 제조 경험에서 진공 드링크웨어와 전문 컵 개발로 이어지며, 각 단계에서 쌓은 역량이 오늘날 사업을 뒷받침하고 있습니다.",

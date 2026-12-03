@@ -3,7 +3,7 @@ window.GINT_DATA = {
     {
       "id": "drinkware",
       "name": "Cups & Tumblers",
-      "short": "Eight cup and tumbler series from the current product library, including pure titanium and stainless steel."
+      "short": "Ten cup and tumbler products from the current product library, including pure titanium and stainless steel."
     }
   ],
   "products": [
@@ -128,43 +128,83 @@ window.GINT_DATA = {
       ]
     },
     {
-      "id": "gint-coffee-480",
-      "name": "480ml Slide-Lid Vacuum Coffee Tumbler",
-      "model": "Series 07",
+      "id": "gint-480-snow-white",
+      "name": "480ml Vacuum Tumbler - Snow White",
+      "model": "Series 08 · Snow White",
       "capacity": "480 ml",
-      "material": "Stainless steel vacuum body",
-      "image": "gint-coffee-480-main",
+      "material": "316L inner / 304 outer stainless steel",
+      "image": "gint-480-snow-white-main",
       "badges": [
         "480 ml",
-        "Slide lid",
-        "Hidden handle"
+        "Snow white",
+        "316L inner"
       ],
-      "description": "A 480 ml vacuum coffee tumbler with a sliding drink lid, a clean tapered body and a hidden metal carry handle.",
+      "description": "A 480 ml vacuum tumbler in snow white, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
-        "gint-coffee-480-main-detail-1",
-        "gint-coffee-480-main-detail-2",
-        "gint-coffee-480-main-detail-3"
+        "gint-480-snow-white-main-detail-1",
+        "gint-480-snow-white-main-detail-2",
+        "gint-480-snow-white-main-detail-3"
       ]
     },
     {
-      "id": "gint-colour-480",
-      "name": "480ml Four-Colour Stainless Steel Tumbler",
-      "model": "Series 08",
+      "id": "gint-480-mint-green",
+      "name": "480ml Vacuum Tumbler - Mint Green",
+      "model": "Series 08 · Mint Green",
       "capacity": "480 ml",
       "material": "316L inner / 304 outer stainless steel",
-      "image": "gint-colour-480-main",
+      "image": "gint-480-mint-green-main",
       "badges": [
         "480 ml",
-        "316L inner",
-        "4 colours"
+        "Mint green",
+        "316L inner"
       ],
-      "description": "A 480 ml vacuum tumbler offered in snow white, mint green, coral pink and volcanic black, with a 316L inner and 304 outer shell.",
+      "description": "A 480 ml vacuum tumbler in mint green, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
-        "gint-colour-480-main-detail-1",
-        "gint-colour-480-main-detail-2",
-        "gint-colour-480-main-detail-3"
+        "gint-480-mint-green-main-detail-1",
+        "gint-480-mint-green-main-detail-2",
+        "gint-480-mint-green-main-detail-3"
+      ]
+    },
+    {
+      "id": "gint-480-coral-pink",
+      "name": "480ml Vacuum Tumbler - Coral Pink",
+      "model": "Series 08 · Coral Pink",
+      "capacity": "480 ml",
+      "material": "316L inner / 304 outer stainless steel",
+      "image": "gint-480-coral-pink-main",
+      "badges": [
+        "480 ml",
+        "Coral pink",
+        "316L inner"
+      ],
+      "description": "A 480 ml vacuum tumbler in coral pink, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
+      "category": "drinkware",
+      "detailImages": [
+        "gint-480-coral-pink-main-detail-1",
+        "gint-480-coral-pink-main-detail-2",
+        "gint-480-coral-pink-main-detail-3"
+      ]
+    },
+    {
+      "id": "gint-480-volcanic-black",
+      "name": "480ml Vacuum Tumbler - Volcanic Black",
+      "model": "Series 08 · Volcanic Black",
+      "capacity": "480 ml",
+      "material": "316L inner / 304 outer stainless steel",
+      "image": "gint-480-volcanic-black-main",
+      "badges": [
+        "480 ml",
+        "Volcanic black",
+        "316L inner"
+      ],
+      "description": "A 480 ml vacuum tumbler in volcanic black, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
+      "category": "drinkware",
+      "detailImages": [
+        "gint-480-volcanic-black-main-detail-1",
+        "gint-480-volcanic-black-main-detail-2",
+        "gint-480-volcanic-black-main-detail-3"
       ]
     }
   ]
