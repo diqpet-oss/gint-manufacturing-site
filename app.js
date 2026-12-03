@@ -27,7 +27,7 @@
         <div class="container topbar-inner">
           <div class="top-contact">
             <span>${icons.phone}<a href="tel:+8615151005188">15151005188</a></span>
-            <span>${icons.mail}<a href="mailto:sales@gintcup.com">sales@gintcup.com</a></span>
+            <span>${icons.mail}<a href="mailto:GINTCUP@OUTLOOK.COM">GINTCUP@OUTLOOK.COM</a></span>
           </div>
           <div class="top-links">
             <a href="https://api.whatsapp.com/send?phone=8615151005188" target="_blank" rel="noopener">WhatsApp</a>
@@ -122,7 +122,7 @@
           <div class="footer-column footer-contact">
             <h3>Get in touch</h3>
             <p>No. 1389, Xinggang Road, Dushangang Town, Pinghu, Zhejiang, China</p>
-            <p><a href="mailto:sales@gintcup.com">sales@gintcup.com</a></p>
+            <p><a href="mailto:GINTCUP@OUTLOOK.COM">GINTCUP@OUTLOOK.COM</a></p>
             <p><a href="tel:+8615151005188">15151005188</a></p>
             <div class="footer-social">
               <a href="https://www.linkedin.com/company/zhejiang-gint-vacuum-flask-technology-co-ltd/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
