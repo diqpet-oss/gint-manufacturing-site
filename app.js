@@ -258,7 +258,10 @@
   function renderHomeProducts(categoryId = "drinkware") {
     const container = $("[data-home-products]");
     if (!container) return;
-    const products = data.products.filter((product) => product.category === categoryId);
+    const products = data.products.filter(
+      (product) =>
+        product.category === categoryId && product.homepage !== false,
+    );
     container.innerHTML = products.map(productCard).join("");
     $$(".category-tab").forEach((button) => {
       button.classList.toggle("is-active", button.dataset.categoryTab === categoryId);

@@ -199,6 +199,7 @@ window.GINT_DATA = {
         "Volcanic black",
         "316L inner"
       ],
+      "homepage": false,
       "description": "A 480 ml vacuum tumbler in volcanic black, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
