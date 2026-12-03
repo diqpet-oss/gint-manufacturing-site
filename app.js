@@ -101,7 +101,7 @@
           <div class="footer-brand">
             <img src="assets/images/web/logo-light.webp" alt="Gint" width="112" height="110">
             <p>
-              A manufacturing partner for insulated drinkware, coolers and everyday lifestyle products.
+              A manufacturing partner for premium cups, titanium tumblers and everyday drinkware.
               Built around in-house design, tooling, quality control and global supply experience.
             </p>
           </div>

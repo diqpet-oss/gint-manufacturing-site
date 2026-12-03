@@ -78,6 +78,28 @@
     Coolers: "保温箱",
     Drinkware: "饮水器具",
     "Cups & Tumblers": "杯子与随行杯",
+    "A manufacturing partner for insulated cups, tumblers and titanium drinkware, with ODM/OEM development, in-house tooling and global supply experience.":
+      "面向保温杯、随行杯与纯钛饮水产品的制造伙伴，提供 ODM/OEM 开发、自有模具和全球供应经验。",
+    "6 Series": "6 个系列",
+    "Cup and tumbler collection": "杯子与随行杯产品系列",
+    "GINT began as a small workshop in a Jiangnan town and grew into an integrated manufacturer of insulated cups, tumblers and titanium drinkware. The business has developed through category expansion, factory investment and continuous learning from customers and international markets.":
+      "GINT 从江南小镇的一间小型工坊起步，发展成为集保温杯、随行杯与纯钛饮水产品于一体的制造商。公司通过品类拓展、工厂投入以及持续学习客户与国际市场需求不断成长。",
+    "Six cup and tumbler series for premium and everyday programs": "面向高端与日常使用的 6 个杯具系列",
+    "Cup and tumbler series": "杯子与随行杯系列",
+    "From early manufacturing experience to vacuum drinkware and specialist cup development, each phase added capabilities that still support the business today.":
+      "从早期制造经验到真空饮水产品与专业杯具开发，每个阶段积累的能力至今仍支撑公司发展。",
+    "Your reliable cup and tumbler manufacturing partner.": "值得信赖的杯具与随行杯制造伙伴。",
+    "Automated lines and dedicated workshops support scalable cup and tumbler production.":
+      "自动化产线与专用车间支持杯具和随行杯的规模化生产。",
+    "GINT's facilities cover cup and tumbler manufacturing and supporting operations, with space and equipment designed for both established programs and new product introductions.":
+      "GINT 的工厂涵盖杯具与随行杯制造及相关配套工序，其空间和设备可同时支持成熟项目与新产品导入。",
+    "GINT's Thailand operation supports drinkware production in Southeast Asia, complementing the group's established manufacturing resources in Zhejiang, China.":
+      "GINT 泰国工厂支持东南亚市场的饮水产品生产，并与中国浙江的成熟制造资源形成互补。",
+    "Product development, CMF, tooling, packaging and production support for private-label and brand-owned cup and tumbler programs.":
+      "为自有品牌和品牌客户提供杯子与随行杯的产品开发、CMF、模具、包装及生产支持。",
+    "Talk to our team about a new cup or tumbler program.": "与我们的团队沟通新的杯子或随行杯项目。",
+    "A manufacturing partner for premium cups, titanium tumblers and everyday drinkware. Built around in-house design, tooling, quality control and global supply experience.":
+      "专注高端杯子、纯钛随行杯与日常饮水产品的制造伙伴，具备自有设计、模具、品控和全球供应经验。",
     "Six cup and tumbler series from the current product library, including pure titanium and stainless steel.":
       "当前产品库中的 6 个杯具系列，包括纯钛与不锈钢款式。",
     "Product details": "产品细节",
@@ -460,6 +482,28 @@
     Coolers: "쿨러",
     Drinkware: "드링크웨어",
     "Cups & Tumblers": "컵 & 텀블러",
+    "A manufacturing partner for insulated cups, tumblers and titanium drinkware, with ODM/OEM development, in-house tooling and global supply experience.":
+      "보온 컵, 텀블러, 티타늄 드링크웨어를 위한 제조 파트너로 ODM/OEM 개발, 자체 금형, 글로벌 공급 경험을 제공합니다.",
+    "6 Series": "6개 시리즈",
+    "Cup and tumbler collection": "컵 & 텀블러 컬렉션",
+    "GINT began as a small workshop in a Jiangnan town and grew into an integrated manufacturer of insulated cups, tumblers and titanium drinkware. The business has developed through category expansion, factory investment and continuous learning from customers and international markets.":
+      "GINT는 중국 장난 지역의 작은 공방에서 시작해 보온 컵, 텀블러, 티타늄 드링크웨어를 아우르는 통합 제조 기업으로 성장했습니다. 제품 카테고리 확장, 공장 투자, 고객과 글로벌 시장에 대한 지속적인 학습을 통해 발전해 왔습니다.",
+    "Six cup and tumbler series for premium and everyday programs": "프리미엄 및 일상용 컵·텀블러 6개 시리즈",
+    "Cup and tumbler series": "컵 & 텀블러 시리즈",
+    "From early manufacturing experience to vacuum drinkware and specialist cup development, each phase added capabilities that still support the business today.":
+      "초기 제조 경험에서 진공 드링크웨어와 전문 컵 개발로 이어지며, 각 단계에서 쌓은 역량이 오늘날 사업을 뒷받침하고 있습니다.",
+    "Your reliable cup and tumbler manufacturing partner.": "믿을 수 있는 컵·텀블러 제조 파트너.",
+    "Automated lines and dedicated workshops support scalable cup and tumbler production.":
+      "자동화 라인과 전용 작업장이 컵과 텀블러의 대규모 생산을 지원합니다.",
+    "GINT's facilities cover cup and tumbler manufacturing and supporting operations, with space and equipment designed for both established programs and new product introductions.":
+      "GINT 공장은 컵·텀블러 제조와 관련 공정을 갖추고 있으며, 기존 프로그램과 신제품 도입을 모두 지원할 수 있는 공간과 설비를 운영합니다.",
+    "GINT's Thailand operation supports drinkware production in Southeast Asia, complementing the group's established manufacturing resources in Zhejiang, China.":
+      "GINT 태국 공장은 동남아시아 드링크웨어 생산을 지원하며 중국 저장성의 기존 제조 자원과 상호 보완합니다.",
+    "Product development, CMF, tooling, packaging and production support for private-label and brand-owned cup and tumbler programs.":
+      "PB 및 브랜드 고객을 위한 컵과 텀블러의 제품 개발, CMF, 금형, 포장 및 생산을 지원합니다.",
+    "Talk to our team about a new cup or tumbler program.": "새로운 컵 또는 텀블러 프로젝트를 팀과 상담하세요.",
+    "A manufacturing partner for premium cups, titanium tumblers and everyday drinkware. Built around in-house design, tooling, quality control and global supply experience.":
+      "프리미엄 컵, 티타늄 텀블러, 일상 드링크웨어를 위한 제조 파트너입니다. 자체 디자인, 금형, 품질 관리, 글로벌 공급 경험을 갖추고 있습니다.",
     "Six cup and tumbler series from the current product library, including pure titanium and stainless steel.":
       "순수 티타늄과 스테인리스 제품을 포함한 현재 제품 라이브러리의 컵·텀블러 6개 시리즈입니다.",
     "Product details": "제품 상세",
