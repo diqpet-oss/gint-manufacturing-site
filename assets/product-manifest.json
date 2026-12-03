@@ -1,0 +1,150 @@
+{
+  "source_root": "C:\\Users\\Administrator\\Desktop\\gint",
+  "product_count": 6,
+  "assets": [
+    {
+      "product_id": "gint-titanium-380",
+      "asset": "gint-titanium-380-main.webp",
+      "type": "main",
+      "source": "01_韩文\\主图\\17960411689520.jpg"
+    },
+    {
+      "product_id": "gint-titanium-380",
+      "asset": "gint-titanium-380-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "01_韩文\\详情页\\详情图_原图还原长图_01.jpg"
+    },
+    {
+      "product_id": "gint-titanium-380",
+      "asset": "gint-titanium-380-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "01_韩文\\详情页\\详情图_原图还原长图_07.jpg"
+    },
+    {
+      "product_id": "gint-titanium-380",
+      "asset": "gint-titanium-380-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "01_韩文\\详情页\\详情图_原图还原长图_10.jpg"
+    },
+    {
+      "product_id": "gint-titanium-240",
+      "asset": "gint-titanium-240-main.webp",
+      "type": "main",
+      "source": "02_韩文\\主图\\17960402569150.jpg"
+    },
+    {
+      "product_id": "gint-titanium-240",
+      "asset": "gint-titanium-240-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "02_韩文\\详情页\\01_封面GINT_780x1187.jpg"
+    },
+    {
+      "product_id": "gint-titanium-240",
+      "asset": "gint-titanium-240-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "02_韩文\\详情页\\05_焕新造型与迷你系列_780x1990.jpg"
+    },
+    {
+      "product_id": "gint-titanium-240",
+      "asset": "gint-titanium-240-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "02_韩文\\详情页\\12_包装艺术与专属定制_780x1786.jpg"
+    },
+    {
+      "product_id": "gint-titanium-370",
+      "asset": "gint-titanium-370-main.webp",
+      "type": "main",
+      "source": "03_韩文\\主图_韩文\\17960413386190.jpeg"
+    },
+    {
+      "product_id": "gint-titanium-370",
+      "asset": "gint-titanium-370-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "03_韩文\\中文\\按白边切片\\01_照片_0000-1745_1250x1745.jpg"
+    },
+    {
+      "product_id": "gint-titanium-370",
+      "asset": "gint-titanium-370-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "03_韩文\\中文\\按白边切片\\03_照片_2463-4427_1250x1964.jpg"
+    },
+    {
+      "product_id": "gint-titanium-370",
+      "asset": "gint-titanium-370-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "03_韩文\\中文\\按白边切片\\05_照片_4787-6637_1250x1850.jpg"
+    },
+    {
+      "product_id": "gint-steel-1200",
+      "asset": "gint-steel-1200-main.webp",
+      "type": "main",
+      "source": "04_韩文\\主图_韩文\\17960414305370.jpeg"
+    },
+    {
+      "product_id": "gint-steel-1200",
+      "asset": "gint-steel-1200-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "04_韩文\\详情页_韩文\\01_照片_0000-2607_1250x2607.jpg"
+    },
+    {
+      "product_id": "gint-steel-1200",
+      "asset": "gint-steel-1200-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "04_韩文\\详情页_韩文\\03_照片_2905-4815_1250x1910.jpg"
+    },
+    {
+      "product_id": "gint-steel-1200",
+      "asset": "gint-steel-1200-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "04_韩文\\详情页_韩文\\05_照片_5240-6979_1250x1739.jpg"
+    },
+    {
+      "product_id": "gint-steel-600-straw",
+      "asset": "gint-steel-600-main.webp",
+      "type": "main",
+      "source": "05_韩文\\主图_韩文\\17960415187860.jpeg"
+    },
+    {
+      "product_id": "gint-steel-600-straw",
+      "asset": "gint-steel-600-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "05_韩文\\详情页_韩文\\01_照片_0000-2612_1250x2612.jpg"
+    },
+    {
+      "product_id": "gint-steel-600-straw",
+      "asset": "gint-steel-600-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "05_韩文\\详情页_韩文\\03_照片_2919-4837_1250x1918.jpg"
+    },
+    {
+      "product_id": "gint-steel-600-straw",
+      "asset": "gint-steel-600-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "05_韩文\\详情页_韩文\\05_照片_5275-7069_1250x1794.jpg"
+    },
+    {
+      "product_id": "gint-titanium-600",
+      "asset": "gint-titanium-600-main.webp",
+      "type": "main",
+      "source": "06_韩文\\主图_韩文\\17960415969230.jpeg"
+    },
+    {
+      "product_id": "gint-titanium-600",
+      "asset": "gint-titanium-600-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "06_韩文\\详情页_韩文\\01_照片_0000-1889_1235x1889.jpg"
+    },
+    {
+      "product_id": "gint-titanium-600",
+      "asset": "gint-titanium-600-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "06_韩文\\详情页_韩文\\03_照片_2536-4463_1235x1927.jpg"
+    },
+    {
+      "product_id": "gint-titanium-600",
+      "asset": "gint-titanium-600-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "06_韩文\\详情页_韩文\\05_照片_4815-6522_1235x1707.jpg"
+    }
+  ]
+}

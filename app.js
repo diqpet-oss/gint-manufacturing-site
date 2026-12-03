@@ -322,6 +322,16 @@
     const id = new URLSearchParams(location.search).get("id") || data.products[0].id;
     const product = productMap.get(id) || data.products[0];
     const category = categoryMap.get(product.category);
+    const detailGallery = (product.detailImages || [])
+      .map(
+        (image, index) => `
+          <figure class="product-story-card reveal ${index % 3 === 1 ? "reveal-delay-1" : index % 3 === 2 ? "reveal-delay-2" : ""}">
+            <img src="${imagePath(image)}" alt="${product.name} detail ${index + 1}" width="900" height="1200" loading="lazy">
+            <figcaption>${String(index + 1).padStart(2, "0")} / ${product.model}</figcaption>
+          </figure>
+        `,
+      )
+      .join("");
     document.title = `${product.name} | GINT`;
     $("[data-product-breadcrumb]").innerHTML = `<a href="index.html">Home</a><span>/</span><a href="products.html?category=${category.id}">${category.name}</a><span>/</span><span>${product.name}</span>`;
     slot.innerHTML = `
@@ -348,6 +358,22 @@
           </div>
         </div>
       </div>
+      ${
+        detailGallery
+          ? `
+            <section class="product-story">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">Product details</p>
+                  <h2>Material, form and daily use.</h2>
+                </div>
+                <p>Selected images from the current GINT product library.</p>
+              </div>
+              <div class="product-story-grid">${detailGallery}</div>
+            </section>
+          `
+          : ""
+      }
       <section class="related-products">
         <div class="section-head">
           <div><p class="eyebrow">Related products</p><h2>More from ${category.name}.</h2></div>

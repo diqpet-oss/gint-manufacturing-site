@@ -78,6 +78,12 @@
     Coolers: "保温箱",
     Drinkware: "饮水器具",
     "Cups & Tumblers": "杯子与随行杯",
+    "Six cup and tumbler series from the current product library, including pure titanium and stainless steel.":
+      "当前产品库中的 6 个杯具系列，包括纯钛与不锈钢款式。",
+    "Product details": "产品细节",
+    "Material, form and daily use.": "材质、造型与日常使用。",
+    "Selected images from the current GINT product library.":
+      "来自当前 GINT 产品库的精选图片。",
     "Insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
       "适用于批发及 ODM/OEM 项目的保温杯、随行杯和办公杯。",
     "Explore insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
@@ -454,6 +460,12 @@
     Coolers: "쿨러",
     Drinkware: "드링크웨어",
     "Cups & Tumblers": "컵 & 텀블러",
+    "Six cup and tumbler series from the current product library, including pure titanium and stainless steel.":
+      "순수 티타늄과 스테인리스 제품을 포함한 현재 제품 라이브러리의 컵·텀블러 6개 시리즈입니다.",
+    "Product details": "제품 상세",
+    "Material, form and daily use.": "소재, 형태, 일상 사용.",
+    "Selected images from the current GINT product library.":
+      "현재 GINT 제품 라이브러리에서 선별한 이미지입니다.",
     "Insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
       "도매 및 ODM/OEM 프로그램을 위한 보온 컵, 텀블러, 사무용 머그입니다.",
     "Explore insulated cups, travel tumblers and office mugs for wholesale and ODM/OEM programs.":
