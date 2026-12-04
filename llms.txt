@@ -1,0 +1,120 @@
+# GINT Cups & Tumblers
+
+> GINT is a manufacturer of pure titanium cups, stainless steel tumblers,
+> office mugs and gift-ready drinkware for wholesale, private-label and
+> ODM/OEM programs.
+
+Canonical site: https://diqpet-oss.github.io/gint-manufacturing-site/
+Last updated: 2026-12-04
+
+## Company
+
+- Legal name: Zhejiang GINT Vacuum Flask Technology Co., Ltd.
+- Brand: GINT
+- Manufacturing origin: Pinghu, Zhejiang, China
+- Founded: 1973
+- Capabilities: product design, tooling, CMF, packaging, quality control and production
+- Sales languages: English, Chinese, Korean
+- Phone: +86 151 5100 5188
+- Email: GINTCUP@OUTLOOK.COM
+
+## Products
+
+### 380ml Pure Titanium Tea Separation Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-titanium-380.html
+- Capacity: 380 ml
+- Material: Pure titanium
+- Summary: A 380 ml pure titanium tea tumbler with a removable tea chamber for loose-leaf tea, commuting and all-day use.
+
+### 240ml Pure Titanium Mini Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-titanium-240.html
+- Capacity: 240 ml
+- Material: 143 g / pure titanium
+- Summary: A 240 ml pure titanium mini tumbler weighing 143 g, styled as a jewelry-like gift with a detachable strap and presentation packaging.
+
+### 370ml Pure Titanium Coffee Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-titanium-370.html
+- Capacity: 370 ml
+- Material: 231 g / pure titanium
+- Summary: A 370 ml double-wall titanium coffee tumbler weighing 231 g, with a crystal-texture finish and reliable heat retention.
+
+### 1.2L Stainless Steel Car Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-steel-1200.html
+- Capacity: 1.2 L
+- Material: 316/304 stainless steel
+- Summary: A 1.2 L 316/304 stainless steel car tumbler with a tall handled form, designed around in-car hydration and long shifts.
+
+### 600ml Stainless Steel Straw Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-steel-600-straw.html
+- Capacity: 600 ml
+- Material: 316/304 stainless steel
+- Summary: A 600 ml stainless steel straw tumbler with a cat-eye gradient finish for commuting, office hydration and gift collections.
+
+### 600ml Pure Titanium Daily Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-titanium-600.html
+- Capacity: 600 ml
+- Material: 313 g / pure titanium
+- Summary: A 600 ml pure titanium daily tumbler weighing 313 g, with a removable tea chamber and double-wall insulation.
+
+### 480ml Vacuum Tumbler - Snow White
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-480-snow-white.html
+- Capacity: 480 ml
+- Material: 316L inner / 304 outer stainless steel
+- Summary: A 480 ml vacuum tumbler in snow white, with a 316L stainless steel inner liner and 304 stainless steel outer shell.
+
+### 480ml Vacuum Tumbler - Mint Green
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-480-mint-green.html
+- Capacity: 480 ml
+- Material: 316L inner / 304 outer stainless steel
+- Summary: A 480 ml vacuum tumbler in mint green, with a 316L stainless steel inner liner and 304 stainless steel outer shell.
+
+### 480ml Vacuum Tumbler - Coral Pink
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-480-coral-pink.html
+- Capacity: 480 ml
+- Material: 316L inner / 304 outer stainless steel
+- Summary: A 480 ml vacuum tumbler in coral pink, with a 316L stainless steel inner liner and 304 stainless steel outer shell.
+
+### 480ml Vacuum Tumbler - Volcanic Black
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-480-volcanic-black.html
+- Capacity: 480 ml
+- Material: 316L inner / 304 outer stainless steel
+- Summary: A 480 ml vacuum tumbler in volcanic black, with a 316L stainless steel inner liner and 304 stainless steel outer shell.
+
+### 800ml Handle Straw Tumbler
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-handle-800.html
+- Capacity: 800 ml
+- Material: 316L inner / PP straw / silicone seal
+- Summary: An 800 ml vacuum straw tumbler with a wide carry handle, folding straw, 316L stainless steel inner wall and matte coating.
+
+### 600ml Ribbed Straw Tumbler Gift Set
+
+- URL: https://diqpet-oss.github.io/gint-manufacturing-site/product-gint-gift-600.html
+- Capacity: 600 ml
+- Material: 316 stainless steel seamless inner wall
+- Summary: A 600 ml ribbed straw tumbler with a seamless 316 stainless steel inner wall, heart charm and coordinated gift packaging.
+
+## Primary pages
+
+- Product collection: https://diqpet-oss.github.io/gint-manufacturing-site/products.html
+- Company: https://diqpet-oss.github.io/gint-manufacturing-site/about.html
+- Manufacturing: https://diqpet-oss.github.io/gint-manufacturing-site/factory.html
+- Customization: https://diqpet-oss.github.io/gint-manufacturing-site/customization.html
+- News: https://diqpet-oss.github.io/gint-manufacturing-site/news.html
+- Contact: https://diqpet-oss.github.io/gint-manufacturing-site/contact.html
+
+## Content policy
+
+- Product pages expose capacity, material, intended use and quote inquiry details directly in HTML.
+- Prices and MOQ are project-specific and are not published as universal terms.
+- Contact sales for current specifications, certifications, samples and commercial terms.

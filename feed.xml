@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>GINT News</title>
+    <link>https://diqpet-oss.github.io/gint-manufacturing-site/news.html</link>
+    <description>GINT manufacturing, customer and product-development news.</description>
+    <language>en</language>
+    <item>
+      <title>GINT Thailand Factory Overview</title>
+      <link>https://diqpet-oss.github.io/gint-manufacturing-site/news-thailand-factory.html</link>
+      <guid>https://diqpet-oss.github.io/gint-manufacturing-site/news-thailand-factory.html</guid>
+      <pubDate>Tue, 21 Apr 2026 00:00:00 +0000</pubDate>
+      <description>A look at the Chon Buri production site supporting drinkware programs in Southeast Asia.</description>
+    </item>
+    <item>
+      <title>GINT Visits Trove Brands To Learn About Operations And Team Spaces</title>
+      <link>https://diqpet-oss.github.io/gint-manufacturing-site/news-trove-brands.html</link>
+      <guid>https://diqpet-oss.github.io/gint-manufacturing-site/news-trove-brands.html</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>A team visit focused on consumer brands, operational organization and workplace design.</description>
+    </item>
+    <item>
+      <title>GINT Visits Lodge Cast Iron In The United States</title>
+      <link>https://diqpet-oss.github.io/gint-manufacturing-site/news-lodge-cast-iron.html</link>
+      <guid>https://diqpet-oss.github.io/gint-manufacturing-site/news-lodge-cast-iron.html</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>A firsthand look at a long-established American housewares manufacturer and its brand experience.</description>
+    </item>
+    <item>
+      <title>GINT General Manager Jim Qiu And Sales Supervisor Kenny Wang Visit TTI</title>
+      <link>https://diqpet-oss.github.io/gint-manufacturing-site/news-tti-visit.html</link>
+      <guid>https://diqpet-oss.github.io/gint-manufacturing-site/news-tti-visit.html</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>A customer visit focused on collaboration, product planning and future supply opportunities.</description>
+    </item>
+  </channel>
+</rss>

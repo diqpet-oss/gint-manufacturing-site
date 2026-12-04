@@ -19,12 +19,13 @@ http://127.0.0.1:8788/
 ## 已实现页面
 
 - `index.html`：双首屏、公司介绍、工厂数据、发展历史、产品切换、服务体系、可持续制造、优势、新闻和询盘入口
-- `products.html`：5 个品类、30 个代表 SKU、分类筛选、搜索
-- `product.html?id=<product-id>`：动态产品详情、规格、相关产品和询盘
+- `products.html`：当前 12 款杯具产品、筛选和搜索
+- `product-<id>.html`：每款产品的静态 SEO 详情、规格、FAQ、相关产品和询盘
 - `about.html`：品牌起源、发展时间线和制造理念
 - `factory.html`：工厂规模、国际布局、生产和质量能力
 - `customization.html`：ODM/OEM 流程、CMF、材料和质量控制
-- `news.html`：新闻列表与文章抽屉
+- `news.html`：新闻列表
+- `news-<id>.html`：可直接索引的静态新闻文章
 - `contact.html`：联系方式、产品分类询盘表单和地址
 
 ## 交互
@@ -33,7 +34,7 @@ http://127.0.0.1:8788/
 - 产品搜索
 - 产品分类筛选
 - 产品详情动态读取
-- 新闻文章弹层
+- 静态新闻文章
 - 移动端菜单
 - ODM/OEM 询盘表单
 - 询盘数据保存在浏览器 `localStorage` 的 `gint-demo-inquiries` 键中
@@ -59,13 +60,30 @@ http://127.0.0.1:8788/
 4. 部署正式隐私政策、Cookie 政策、条款和表单数据保留规则。
 5. 如需直接替换原品牌官网，先完成域名、DNS、SEO 301 规则和旧链接映射。
 
+## SEO 与 GEO
+
+- 公共页面均生成 Canonical、hreflang、Open Graph、Twitter 和 robots 元数据
+- 产品与新闻使用静态 HTML，搜索引擎和 AI 爬虫无需执行 JavaScript 即可读取正文
+- 结构化数据包括 Organization、WebSite、Product、FAQPage、Article 和 BreadcrumbList
+- `sitemap.xml`、`feed.xml`、`robots.txt`、`llms.txt`、`ai.txt` 和 `site.webmanifest` 已生成
+- `robots.txt` 明确允许 GPTBot、OAI-SearchBot、PerplexityBot、ClaudeBot、Bingbot 等搜索与 AI 爬虫
+
+产品、新闻或公开域名变更后重新生成：
+
+```powershell
+python scripts/build_gint_seo.py
+```
+
+公开域名配置位于 `scripts/build_gint_seo.py` 的 `BASE_URL`，切换到正式域名时需同步修改。
+
 ## 文件结构
 
 ```text
 gintstar_b2b_site/
 ├─ index.html
 ├─ products.html
-├─ product.html
+├─ product-<id>.html
+├─ news-<id>.html
 ├─ about.html
 ├─ factory.html
 ├─ customization.html
@@ -74,6 +92,9 @@ gintstar_b2b_site/
 ├─ data.js
 ├─ app.js
 ├─ styles.css
+├─ sitemap.xml
+├─ robots.txt
+├─ llms.txt
 ├─ assets/
 │  └─ images/
 │     ├─ source/

@@ -1,0 +1,16 @@
+{
+  "name": "GINT Cups & Tumblers",
+  "short_name": "GINT",
+  "description": "Pure titanium and stainless steel cups, tumblers and gift sets.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f1f6",
+  "theme_color": "#3a1d47",
+  "icons": [
+    {
+      "src": "assets/images/web/logo-main.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}

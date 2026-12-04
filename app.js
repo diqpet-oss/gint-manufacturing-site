@@ -214,14 +214,14 @@
   function productCard(product, index = 0) {
     return `
       <article class="product-card reveal ${index % 3 === 1 ? "reveal-delay-1" : index % 3 === 2 ? "reveal-delay-2" : ""}" data-category="${product.category}">
-        <a class="product-image" href="product.html?id=${product.id}">
+        <a class="product-image" href="product-${product.id}.html">
           <span class="product-index">${String(index + 1).padStart(2, "0")}</span>
           <img src="${imagePath(product.image)}" alt="${product.name}" loading="lazy" width="700" height="700">
           <span class="product-arrow">${icons.arrow}</span>
         </a>
         <div class="product-info">
           <span class="product-category">${categoryMap.get(product.category).name}</span>
-          <h3><a href="product.html?id=${product.id}">${product.name}</a></h3>
+          <h3><a href="product-${product.id}.html">${product.name}</a></h3>
           <div class="product-meta"><span>${product.model}</span><span>${product.capacity}</span></div>
         </div>
       </article>
@@ -231,14 +231,14 @@
   function newsCard(article, index = 0) {
     return `
       <article class="news-card reveal ${index % 2 ? "reveal-delay-1" : ""}">
-        <button class="news-image" type="button" data-article="${article.id}" aria-label="Read ${article.title}">
+        <a class="news-image" href="news-${article.id}.html" aria-label="Read ${article.title}">
           <img src="${imagePath(article.image)}" alt="" width="720" height="540" loading="lazy">
           <span class="news-date">${article.date}</span>
-        </button>
+        </a>
         <div class="news-copy">
           <h3>${article.title}</h3>
           <p>${article.excerpt}</p>
-          <button class="text-link" type="button" data-article="${article.id}">Read story ${icons.arrow}</button>
+          <a class="text-link" href="news-${article.id}.html">Read story ${icons.arrow}</a>
         </div>
       </article>
     `;
@@ -336,7 +336,7 @@
       )
       .join("");
     document.title = `${product.name} | GINT`;
-    $("[data-product-breadcrumb]").innerHTML = `<a href="index.html">Home</a><span>/</span><a href="products.html?category=${category.id}">${category.name}</a><span>/</span><span>${product.name}</span>`;
+    $("[data-product-breadcrumb]").innerHTML = `<a href="index.html">Home</a><span>/</span><a href="products.html">${category.name}</a><span>/</span><span>${product.name}</span>`;
     slot.innerHTML = `
       <div class="product-detail">
         <div class="product-detail-image reveal">
@@ -380,7 +380,7 @@
       <section class="related-products">
         <div class="section-head">
           <div><p class="eyebrow">Related products</p><h2>More from ${category.name}.</h2></div>
-          <a class="text-link" href="products.html?category=${category.id}">View category ${icons.arrow}</a>
+          <a class="text-link" href="products.html">View category ${icons.arrow}</a>
         </div>
         <div class="product-grid">
           ${data.products.filter((item) => item.category === product.category && item.id !== product.id).slice(0, 3).map(productCard).join("")}
@@ -538,7 +538,7 @@
     $("[data-search-results]").innerHTML = matches
       .map(
         (product) => `
-          <a class="search-result" href="product.html?id=${product.id}">
+          <a class="search-result" href="product-${product.id}.html">
             <img src="${imagePath(product.image)}" alt="" width="68" height="82">
             <span><strong>${product.name}</strong><span>${categoryMap.get(product.category).name} · ${product.model}</span></span>
           </a>
