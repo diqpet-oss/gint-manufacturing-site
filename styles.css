@@ -1232,6 +1232,16 @@ select:focus-visible {
   gap: clamp(18px, 2.4vw, 34px);
 }
 
+[data-home-products] {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+[data-home-products] .product-card {
+  flex: 0 1 31%;
+}
+
 .product-card {
   min-width: 0;
 }
@@ -2673,6 +2683,10 @@ select:focus-visible {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  [data-home-products] .product-card {
+    flex-basis: 48%;
+  }
+
   .process-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2833,6 +2847,10 @@ select:focus-visible {
 
   .product-grid {
     grid-template-columns: 1fr;
+  }
+
+  [data-home-products] .product-card {
+    flex-basis: 100%;
   }
 
   .product-arrow {

@@ -3,7 +3,7 @@ window.GINT_DATA = {
     {
       "id": "drinkware",
       "name": "Cups & Tumblers",
-      "short": "Ten cup and tumbler products from the current product library, including pure titanium and stainless steel."
+      "short": "Twelve cup and tumbler products from the current product library, including pure titanium and stainless steel."
     }
   ],
   "products": [
@@ -206,6 +206,46 @@ window.GINT_DATA = {
         "gint-480-volcanic-black-main-detail-1",
         "gint-480-volcanic-black-main-detail-2",
         "gint-480-volcanic-black-main-detail-3"
+      ]
+    },
+    {
+      "id": "gint-handle-800",
+      "name": "800ml Handle Straw Tumbler",
+      "model": "Series 09",
+      "capacity": "800 ml",
+      "material": "316L inner / PP straw / silicone seal",
+      "image": "gint-handle-800-main",
+      "badges": [
+        "800 ml",
+        "316L inner",
+        "Folding straw"
+      ],
+      "description": "An 800 ml vacuum straw tumbler with a wide carry handle, folding straw, 316L stainless steel inner wall and matte coating.",
+      "category": "drinkware",
+      "detailImages": [
+        "gint-handle-800-main-detail-1",
+        "gint-handle-800-main-detail-2",
+        "gint-handle-800-main-detail-3"
+      ]
+    },
+    {
+      "id": "gint-gift-600",
+      "name": "600ml Ribbed Straw Tumbler Gift Set",
+      "model": "Series 10",
+      "capacity": "600 ml",
+      "material": "316 stainless steel seamless inner wall",
+      "image": "gint-gift-600-main",
+      "badges": [
+        "600 ml",
+        "316 steel",
+        "Gift set"
+      ],
+      "description": "A 600 ml ribbed straw tumbler with a seamless 316 stainless steel inner wall, heart charm and coordinated gift packaging.",
+      "category": "drinkware",
+      "detailImages": [
+        "gint-gift-600-main-detail-1",
+        "gint-gift-600-main-detail-2",
+        "gint-gift-600-main-detail-3"
       ]
     }
   ]

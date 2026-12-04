@@ -1,6 +1,6 @@
 {
   "source_root": "C:\\Users\\Administrator\\Desktop\\gint",
-  "product_count": 10,
+  "product_count": 12,
   "assets": [
     {
       "product_id": "gint-titanium-380",
@@ -241,6 +241,54 @@
       "asset": "gint-480-volcanic-black-main-detail-3.webp",
       "type": "detail-3",
       "source": "08_韩文\\7.jpg"
+    },
+    {
+      "product_id": "gint-handle-800",
+      "asset": "gint-handle-800-main.webp",
+      "type": "main",
+      "source": "09_韩文\\main\\sku_01.jpg"
+    },
+    {
+      "product_id": "gint-handle-800",
+      "asset": "gint-handle-800-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "09_韩文\\main\\main_01.jpg"
+    },
+    {
+      "product_id": "gint-handle-800",
+      "asset": "gint-handle-800-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "09_韩文\\detail_ko\\detail_12.jpg"
+    },
+    {
+      "product_id": "gint-handle-800",
+      "asset": "gint-handle-800-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "09_韩文\\detail_ko\\detail_18.jpg"
+    },
+    {
+      "product_id": "gint-gift-600",
+      "asset": "gint-gift-600-main.webp",
+      "type": "main",
+      "source": "10_韩文\\主图_\\sku_01.jpg"
+    },
+    {
+      "product_id": "gint-gift-600",
+      "asset": "gint-gift-600-main-detail-1.webp",
+      "type": "detail-1",
+      "source": "10_韩文\\主图_\\main_01.jpg"
+    },
+    {
+      "product_id": "gint-gift-600",
+      "asset": "gint-gift-600-main-detail-2.webp",
+      "type": "detail-2",
+      "source": "10_韩文\\详情页长图\\block_06.jpg"
+    },
+    {
+      "product_id": "gint-gift-600",
+      "asset": "gint-gift-600-main-detail-3.webp",
+      "type": "detail-3",
+      "source": "10_韩文\\详情页长图\\block_08.jpg"
     }
   ]
 }
