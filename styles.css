@@ -1,15 +1,15 @@
 :root {
-  --navy: #3a1d47;
-  --navy-deep: #24102d;
-  --ink: #2b1d31;
-  --teal: #a66ab8;
-  --teal-dark: #7b478e;
-  --lime: #eeddf4;
-  --sand: #f7f1f6;
-  --paper: #fcf9fb;
+  --navy: #263633;
+  --navy-deep: #17201f;
+  --ink: #232b29;
+  --teal: #b58a5a;
+  --teal-dark: #8a6540;
+  --lime: #eadcc6;
+  --sand: #f3f0e9;
+  --paper: #fbfaf6;
   --white: #ffffff;
-  --muted: #73667a;
-  --line: rgba(75, 42, 88, 0.16);
+  --muted: #6d746f;
+  --line: rgba(38, 54, 51, 0.16);
   --line-light: rgba(255, 255, 255, 0.18);
   --sans: "Manrope", "Noto Sans", "Microsoft YaHei", sans-serif;
   --serif: "DM Serif Display", "Times New Roman", serif;
@@ -229,7 +229,7 @@ select:focus-visible {
   z-index: 60;
   height: var(--header-height);
   background: rgba(255, 255, 255, 0.96);
-  border-bottom: 1px solid rgba(75, 42, 88, 0.1);
+  border-bottom: 1px solid rgba(38, 54, 51, 0.1);
   backdrop-filter: blur(16px);
   transition:
     height 300ms var(--ease),
@@ -679,8 +679,8 @@ select:focus-visible {
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(90deg, rgba(31, 13, 39, 0.9) 0%, rgba(44, 20, 55, 0.52) 42%, rgba(44, 20, 55, 0.05) 72%),
-    linear-gradient(to top, rgba(31, 13, 39, 0.58), transparent 45%);
+    linear-gradient(90deg, rgba(19, 29, 27, 0.9) 0%, rgba(35, 50, 46, 0.52) 42%, rgba(35, 50, 46, 0.05) 72%),
+    linear-gradient(to top, rgba(19, 29, 27, 0.58), transparent 45%);
   content: "";
 }
 
@@ -866,7 +866,7 @@ select:focus-visible {
   flex: 0 0 auto;
   place-items: center;
   color: var(--teal-dark);
-  background: rgba(166, 106, 184, 0.1);
+  background: rgba(181, 138, 90, 0.1);
   border-radius: 50%;
 }
 
@@ -1041,8 +1041,8 @@ select:focus-visible {
   overflow: hidden;
   color: var(--white);
   background:
-    linear-gradient(110deg, rgba(35, 15, 44, 0.98), rgba(93, 46, 108, 0.93)),
-    url("assets/images/web/hero-purple-collection.webp") center / cover;
+    linear-gradient(110deg, rgba(20, 31, 28, 0.98), rgba(60, 83, 73, 0.93)),
+    url("assets/images/web/hero-forest-collection.webp") center / cover;
 }
 
 .capability-grid {
@@ -1257,7 +1257,7 @@ select:focus-visible {
   place-items: center;
   overflow: hidden;
   background: var(--white);
-  border: 1px solid rgba(75, 42, 88, 0.08);
+  border: 1px solid rgba(38, 54, 51, 0.08);
 }
 
 .product-image img {
@@ -1275,7 +1275,7 @@ select:focus-visible {
   position: absolute;
   top: 15px;
   left: 16px;
-  color: rgba(75, 42, 88, 0.38);
+  color: rgba(38, 54, 51, 0.38);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1686,38 +1686,38 @@ select:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(34, 14, 43, 0.92), rgba(34, 14, 43, 0.34)),
-    url("assets/images/web/hero-purple-collection.webp") center / cover;
+    linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.34)),
+    url("assets/images/web/hero-forest-collection.webp") center / cover;
   content: "";
 }
 
 .page-hero--products::before {
   background:
-    linear-gradient(90deg, rgba(34, 14, 43, 0.92), rgba(34, 14, 43, 0.35)),
-    url("assets/images/web/hero-purple-cups.webp") center / cover;
+    linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.35)),
+    url("assets/images/web/hero-forest-cups.webp") center / cover;
 }
 
 .page-hero--factory::before {
   background:
-    linear-gradient(90deg, rgba(34, 14, 43, 0.92), rgba(34, 14, 43, 0.34)),
+    linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.34)),
     url("assets/images/web/gint-titanium-600-main-detail-1.webp") center / cover;
 }
 
 .page-hero--news::before {
   background:
-    linear-gradient(90deg, rgba(34, 14, 43, 0.92), rgba(34, 14, 43, 0.38)),
+    linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.38)),
     url("assets/images/web/gint-titanium-370-main-detail-2.webp") center / cover;
 }
 
 .page-hero--contact::before {
   background:
-    linear-gradient(90deg, rgba(34, 14, 43, 0.94), rgba(34, 14, 43, 0.4)),
+    linear-gradient(90deg, rgba(21, 31, 29, 0.94), rgba(21, 31, 29, 0.4)),
     url("assets/images/web/gint-titanium-380-main-detail-1.webp") center / cover;
 }
 
 .page-hero--custom::before {
   background:
-    linear-gradient(90deg, rgba(34, 14, 43, 0.92), rgba(34, 14, 43, 0.32)),
+    linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.32)),
     url("assets/images/web/gint-titanium-240-main-detail-2.webp") center / cover;
 }
 
@@ -1876,8 +1876,8 @@ select:focus-visible {
 .product-badges span {
   padding: 7px 10px;
   color: var(--teal-dark);
-  background: rgba(166, 106, 184, 0.1);
-  border: 1px solid rgba(166, 106, 184, 0.2);
+  background: rgba(181, 138, 90, 0.1);
+  border: 1px solid rgba(181, 138, 90, 0.2);
   font-size: 9px;
   font-weight: 700;
 }
@@ -2393,7 +2393,7 @@ select:focus-visible {
   place-items: center;
   overflow: hidden;
   background:
-    linear-gradient(rgba(58, 29, 71, 0.88), rgba(36, 16, 45, 0.92)),
+    linear-gradient(rgba(38, 54, 51, 0.88), rgba(23, 32, 31, 0.92)),
     repeating-linear-gradient(45deg, transparent, transparent 32px, rgba(255, 255, 255, 0.08) 33px, rgba(255, 255, 255, 0.08) 34px),
     var(--navy);
   color: var(--white);
@@ -2857,7 +2857,7 @@ select:focus-visible {
   }
 
   .hero-slide::before {
-    background: linear-gradient(90deg, rgba(31, 13, 39, 0.9), rgba(31, 13, 39, 0.4));
+    background: linear-gradient(90deg, rgba(19, 29, 27, 0.9), rgba(19, 29, 27, 0.4));
   }
 
   .hero-copy {
