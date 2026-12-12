@@ -6,8 +6,8 @@
   const categoryMap = new Map(data.categories.map((category) => [category.id, category]));
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const currentFile = location.pathname.split("/").pop() || "index.html";
-  const imagePath = (name, small = false) =>
-    `assets/images/web/${name}${small ? "" : ""}.webp`;
+  const imagePath = (name) =>
+    `assets/images/web/${name}.webp?v=20261212-restore`;
 
   const icons = {
     arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>',
