@@ -25,7 +25,8 @@ window.GINT_DATA = {
         "gint-titanium-380-main-detail-1",
         "gint-titanium-380-main-detail-2",
         "gint-titanium-380-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-titanium-240",
@@ -45,7 +46,8 @@ window.GINT_DATA = {
         "gint-titanium-240-main-detail-1",
         "gint-titanium-240-main-detail-2",
         "gint-titanium-240-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-titanium-370",
@@ -65,7 +67,8 @@ window.GINT_DATA = {
         "gint-titanium-370-main-detail-1",
         "gint-titanium-370-main-detail-2",
         "gint-titanium-370-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-steel-1200",
@@ -85,7 +88,8 @@ window.GINT_DATA = {
         "gint-steel-1200-main-detail-1",
         "gint-steel-1200-main-detail-2",
         "gint-steel-1200-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-steel-600-straw",
@@ -105,7 +109,8 @@ window.GINT_DATA = {
         "gint-steel-600-main-detail-1",
         "gint-steel-600-main-detail-2",
         "gint-steel-600-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-titanium-600",
@@ -125,7 +130,8 @@ window.GINT_DATA = {
         "gint-titanium-600-main-detail-1",
         "gint-titanium-600-main-detail-2",
         "gint-titanium-600-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-480-snow-white",
@@ -145,7 +151,8 @@ window.GINT_DATA = {
         "gint-480-snow-white-main-detail-1",
         "gint-480-snow-white-main-detail-2",
         "gint-480-snow-white-main-detail-3"
-      ]
+      ],
+      "homepage": true
     },
     {
       "id": "gint-480-mint-green",
@@ -165,7 +172,8 @@ window.GINT_DATA = {
         "gint-480-mint-green-main-detail-1",
         "gint-480-mint-green-main-detail-2",
         "gint-480-mint-green-main-detail-3"
-      ]
+      ],
+      "homepage": true
     },
     {
       "id": "gint-480-coral-pink",
@@ -185,7 +193,8 @@ window.GINT_DATA = {
         "gint-480-coral-pink-main-detail-1",
         "gint-480-coral-pink-main-detail-2",
         "gint-480-coral-pink-main-detail-3"
-      ]
+      ],
+      "homepage": true
     },
     {
       "id": "gint-480-volcanic-black",
@@ -205,7 +214,8 @@ window.GINT_DATA = {
         "gint-480-volcanic-black-main-detail-1",
         "gint-480-volcanic-black-main-detail-2",
         "gint-480-volcanic-black-main-detail-3"
-      ]
+      ],
+      "homepage": true
     },
     {
       "id": "gint-handle-800",
@@ -225,7 +235,8 @@ window.GINT_DATA = {
         "gint-handle-800-main-detail-1",
         "gint-handle-800-main-detail-2",
         "gint-handle-800-main-detail-3"
-      ]
+      ],
+      "homepage": false
     },
     {
       "id": "gint-gift-600",
@@ -245,7 +256,8 @@ window.GINT_DATA = {
         "gint-gift-600-main-detail-1",
         "gint-gift-600-main-detail-2",
         "gint-gift-600-main-detail-3"
-      ]
+      ],
+      "homepage": false
     }
   ]
 ,

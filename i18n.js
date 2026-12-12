@@ -75,9 +75,11 @@
     "A long view of manufacturing.": "以长期视角做制造。",
     "Platforms ready for your market.": "面向你所在市场的产品平台。",
     "Cup platforms ready for your market.": "面向市场的杯子产品平台。",
+    "Four colours. One everyday silhouette.": "四色选择，一种日常杯型。",
     Coolers: "保温箱",
     Drinkware: "饮水器具",
     "Cups & Tumblers": "杯子与随行杯",
+    "480ml Four-Colour Collection": "480ml 四色系列",
     "A manufacturing partner for insulated cups, tumblers and titanium drinkware, with ODM/OEM development, in-house tooling and global supply experience.":
       "面向保温杯、随行杯与纯钛饮水产品的制造伙伴，提供 ODM/OEM 开发、自有模具和全球供应经验。",
     "6 Series": "6 个系列",
@@ -488,9 +490,11 @@
     "A long view of manufacturing.": "긴 시각으로 바라보는 제조.",
     "Platforms ready for your market.": "시장에 바로 적용할 수 있는 제품 플랫폼.",
     "Cup platforms ready for your market.": "시장에 맞춘 컵 제품 플랫폼.",
+    "Four colours. One everyday silhouette.": "네 가지 컬러, 하나의 데일리 실루엣.",
     Coolers: "쿨러",
     Drinkware: "드링크웨어",
     "Cups & Tumblers": "컵 & 텀블러",
+    "480ml Four-Colour Collection": "480ml 4컬러 컬렉션",
     "A manufacturing partner for insulated cups, tumblers and titanium drinkware, with ODM/OEM development, in-house tooling and global supply experience.":
       "보온 컵, 텀블러, 티타늄 드링크웨어를 위한 제조 파트너로 ODM/OEM 개발, 자체 금형, 글로벌 공급 경험을 제공합니다.",
     "6 Series": "6개 시리즈",
