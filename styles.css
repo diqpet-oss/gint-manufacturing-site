@@ -1,15 +1,15 @@
 :root {
-  --navy: #263633;
-  --navy-deep: #17201f;
-  --ink: #232b29;
-  --teal: #b58a5a;
-  --teal-dark: #8a6540;
-  --lime: #eadcc6;
-  --sand: #f3f0e9;
-  --paper: #fbfaf6;
+  --navy: #2f7d68;
+  --navy-deep: #e8f7f1;
+  --ink: #23433a;
+  --teal: #67c5a7;
+  --teal-dark: #3c9c80;
+  --lime: #ffe6a8;
+  --sand: #f7fbf7;
+  --paper: #fffdf8;
   --white: #ffffff;
-  --muted: #6d746f;
-  --line: rgba(38, 54, 51, 0.16);
+  --muted: #647b73;
+  --line: rgba(47, 125, 104, 0.16);
   --line-light: rgba(255, 255, 255, 0.18);
   --sans: "Manrope", "Noto Sans", "Microsoft YaHei", sans-serif;
   --serif: "DM Serif Display", "Times New Roman", serif;
@@ -205,7 +205,7 @@ select:focus-visible {
   padding: 8px;
   background: var(--white);
   border: 1px solid var(--line);
-  box-shadow: 0 14px 40px rgba(8, 28, 37, 0.16);
+  box-shadow: 0 14px 40px rgba(47, 125, 104, 0.16);
 }
 
 .language-options a {
@@ -229,7 +229,7 @@ select:focus-visible {
   z-index: 60;
   height: var(--header-height);
   background: rgba(255, 255, 255, 0.96);
-  border-bottom: 1px solid rgba(38, 54, 51, 0.1);
+  border-bottom: 1px solid rgba(47, 125, 104, 0.1);
   backdrop-filter: blur(16px);
   transition:
     height 300ms var(--ease),
@@ -238,7 +238,7 @@ select:focus-visible {
 
 .site-header.is-scrolled {
   height: 72px;
-  box-shadow: 0 12px 32px rgba(10, 35, 46, 0.08);
+  box-shadow: 0 12px 32px rgba(47, 125, 104, 0.08);
 }
 
 .nav-inner {
@@ -554,7 +554,7 @@ select:focus-visible {
   padding: 25px var(--gutter) 50px;
   flex-direction: column;
   color: var(--white);
-  background: rgba(8, 29, 38, 0.98);
+  background: rgba(245, 252, 249, 0.99);
   opacity: 0;
   pointer-events: none;
   transform: translateY(-3%);
@@ -1042,7 +1042,7 @@ select:focus-visible {
   color: var(--white);
   background:
     linear-gradient(110deg, rgba(20, 31, 28, 0.98), rgba(60, 83, 73, 0.93)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-newsfix2") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
 }
 
 .capability-grid {
@@ -1257,7 +1257,7 @@ select:focus-visible {
   place-items: center;
   overflow: hidden;
   background: var(--white);
-  border: 1px solid rgba(38, 54, 51, 0.08);
+  border: 1px solid rgba(47, 125, 104, 0.08);
 }
 
 .product-image img {
@@ -1275,7 +1275,7 @@ select:focus-visible {
   position: absolute;
   top: 15px;
   left: 16px;
-  color: rgba(38, 54, 51, 0.38);
+  color: rgba(47, 125, 104, 0.38);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1687,14 +1687,14 @@ select:focus-visible {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.34)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-newsfix2") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
   content: "";
 }
 
 .page-hero--products::before {
   background:
     linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.35)),
-    url("assets/images/web/hero-forest-cups.webp?v=20261218-newsfix2") center / cover;
+    url("assets/images/web/hero-forest-cups.webp?v=20261218-lighttheme") center / cover;
 }
 
 .page-hero--factory::before {
@@ -2393,7 +2393,7 @@ select:focus-visible {
   place-items: center;
   overflow: hidden;
   background:
-    linear-gradient(rgba(38, 54, 51, 0.88), rgba(23, 32, 31, 0.92)),
+    linear-gradient(rgba(76, 175, 147, 0.88), rgba(47, 125, 104, 0.92)),
     repeating-linear-gradient(45deg, transparent, transparent 32px, rgba(255, 255, 255, 0.08) 33px, rgba(255, 255, 255, 0.08) 34px),
     var(--navy);
   color: var(--white);
@@ -2480,7 +2480,7 @@ select:focus-visible {
   position: fixed;
   inset: 0;
   z-index: 140;
-  background: rgba(6, 23, 31, 0.5);
+  background: rgba(47, 125, 104, 0.22);
   opacity: 0;
   pointer-events: none;
   transition: opacity 250ms ease;
@@ -2546,7 +2546,7 @@ select:focus-visible {
   padding: 15px 18px;
   color: var(--white);
   background: var(--navy-deep);
-  box-shadow: 0 18px 50px rgba(5, 21, 29, 0.22);
+  box-shadow: 0 18px 50px rgba(47, 125, 104, 0.22);
   font-size: 11px;
   opacity: 0;
   pointer-events: none;
@@ -2646,6 +2646,270 @@ select:focus-visible {
   font-size: 8px;
   letter-spacing: 0.07em;
   text-transform: uppercase;
+}
+
+/* Bright theme */
+.eyebrow--light {
+  color: var(--navy);
+}
+
+.topbar {
+  color: var(--muted);
+  background: #e5f6ef;
+}
+
+.top-contact a:hover,
+.top-links a:hover {
+  color: var(--navy);
+}
+
+.mobile-menu {
+  color: var(--ink);
+  background: #f9fcf9;
+}
+
+.mobile-menu-head .logo-copy strong,
+.mobile-menu-head .search-button {
+  color: var(--navy);
+}
+
+.mobile-menu-head .logo-copy span,
+.mobile-menu-foot {
+  color: var(--muted);
+}
+
+.mobile-menu-head .search-button {
+  border-color: var(--line);
+}
+
+.search-panel {
+  color: var(--ink);
+  background: rgba(246, 252, 249, 0.99);
+}
+
+.search-panel-head,
+.search-form {
+  border-color: var(--line);
+}
+
+.search-form input {
+  color: var(--ink);
+}
+
+.search-form input::placeholder {
+  color: rgba(35, 67, 58, 0.35);
+}
+
+.search-result {
+  color: var(--ink);
+  background: var(--white);
+  border-color: var(--line);
+}
+
+.hero {
+  color: var(--ink);
+  background: #e5f6ef;
+}
+
+.hero-slide::before {
+  background:
+    linear-gradient(90deg, rgba(238, 250, 245, 0.88) 0%, rgba(234, 248, 242, 0.46) 42%, rgba(234, 248, 242, 0.04) 72%),
+    linear-gradient(to top, rgba(194, 234, 218, 0.28), transparent 45%);
+}
+
+.hero-copy p {
+  color: var(--muted);
+}
+
+.hero-text-link {
+  color: var(--navy);
+  border-color: rgba(47, 125, 104, 0.45);
+}
+
+.hero-dot {
+  background: rgba(47, 125, 104, 0.24);
+}
+
+.hero-dot.is-active {
+  background: var(--teal-dark);
+}
+
+.capability {
+  color: var(--ink);
+  background:
+    linear-gradient(110deg, rgba(241, 252, 247, 0.96), rgba(206, 240, 228, 0.88)),
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
+}
+
+.capability-copy p,
+.capability-stat span {
+  color: var(--muted);
+}
+
+.capability-stats {
+  border-color: var(--line);
+}
+
+.capability-stat {
+  border-color: var(--line);
+}
+
+.capability-stat strong {
+  color: var(--navy);
+}
+
+.service-section {
+  color: var(--ink);
+  background: #e7f7f0;
+}
+
+.service-copy p,
+.service-type p,
+.service-list li {
+  color: var(--muted);
+}
+
+.service-types {
+  background: var(--line);
+  border-color: var(--line);
+}
+
+.service-type {
+  background: var(--white);
+}
+
+.service-list {
+  border-color: var(--line);
+}
+
+.service-list li {
+  border-color: var(--line);
+}
+
+.advantages {
+  color: var(--ink);
+  background: #f0faf5;
+}
+
+.advantages .section-head h2 {
+  color: var(--navy);
+}
+
+.advantages .section-head p,
+.advantage-card p {
+  color: var(--muted);
+}
+
+.advantages-grid {
+  background: var(--line);
+  border-color: var(--line);
+}
+
+.advantage-card {
+  background: var(--white);
+}
+
+.advantage-card span {
+  color: var(--teal-dark);
+}
+
+.closing-cta {
+  color: var(--ink);
+  background: #9edcc5;
+}
+
+.closing-cta::before {
+  border-color: rgba(47, 125, 104, 0.18);
+}
+
+.closing-copy p {
+  color: var(--muted);
+}
+
+.page-hero {
+  color: var(--ink);
+  background: #eaf8f2;
+}
+
+.page-hero::before {
+  background:
+    linear-gradient(90deg, rgba(239, 251, 246, 0.94), rgba(231, 247, 240, 0.62)),
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
+}
+
+.page-hero--products::before {
+  background:
+    linear-gradient(90deg, rgba(239, 251, 246, 0.94), rgba(231, 247, 240, 0.58)),
+    url("assets/images/web/hero-forest-cups.webp?v=20261218-lighttheme") center / cover;
+}
+
+.page-hero--factory::before {
+  background:
+    linear-gradient(90deg, rgba(239, 251, 246, 0.95), rgba(231, 247, 240, 0.64)),
+    url("assets/images/web/gint-titanium-600-main-detail-1.webp") center / cover;
+}
+
+.page-hero--news::before {
+  background:
+    linear-gradient(90deg, rgba(239, 251, 246, 0.95), rgba(231, 247, 240, 0.64)),
+    url("assets/images/web/gint-titanium-370-main-detail-2.webp") center / cover;
+}
+
+.page-hero--contact::before {
+  background:
+    linear-gradient(90deg, rgba(239, 251, 246, 0.95), rgba(231, 247, 240, 0.64)),
+    url("assets/images/web/gint-titanium-380-main-detail-1.webp") center / cover;
+}
+
+.page-hero--custom::before {
+  background:
+    linear-gradient(90deg, rgba(239, 251, 246, 0.95), rgba(231, 247, 240, 0.64)),
+    url("assets/images/web/gint-titanium-240-main-detail-2.webp") center / cover;
+}
+
+.breadcrumbs {
+  color: var(--muted);
+}
+
+.breadcrumbs a:hover {
+  color: var(--navy);
+}
+
+.page-hero p {
+  color: var(--muted);
+}
+
+.toast {
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+
+.site-footer {
+  color: var(--muted);
+  background: #e5f6ef;
+}
+
+.footer-brand p,
+.footer-column a,
+.footer-bottom {
+  color: var(--muted);
+}
+
+.footer-column h3 {
+  color: var(--navy);
+}
+
+.footer-column a:hover {
+  color: var(--navy);
+}
+
+.footer-social a {
+  border-color: var(--line);
+}
+
+.footer-bottom {
+  border-color: var(--line);
 }
 
 .reveal {

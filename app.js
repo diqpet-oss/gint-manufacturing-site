@@ -6,7 +6,8 @@
   const categoryMap = new Map(data.categories.map((category) => [category.id, category]));
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const currentFile = location.pathname.split("/").pop() || "index.html";
-  const imagePath = (name) => `assets/images/web/${name}.webp`;
+  const imagePath = (name) =>
+    `assets/images/web/${name}.webp?v=20261218-lighttheme`;
 
   const icons = {
     arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>',
@@ -98,7 +99,7 @@
       <footer class="site-footer">
         <div class="footer-top">
           <div class="footer-brand">
-            <img src="assets/images/web/logo-light.webp" alt="Gint" width="112" height="110">
+            <img src="assets/images/web/logo-main.webp" alt="Gint" width="112" height="110">
             <p>
               A manufacturing partner for premium cups, titanium tumblers and everyday drinkware.
               Built around in-house design, tooling, quality control and global supply experience.
@@ -143,7 +144,7 @@
       <div class="mobile-menu" data-mobile-menu aria-hidden="true">
         <div class="mobile-menu-head">
           <a class="site-logo" href="index.html">
-            <img src="assets/images/web/logo-light.webp" alt="" width="42" height="42">
+            <img src="assets/images/web/logo-main.webp" alt="" width="42" height="42">
             <span class="logo-copy"><strong>GINT</strong><span>Manufacturing partner</span></span>
           </a>
           <button class="close-button" type="button" data-close-menu aria-label="Close menu">${icons.close}</button>
