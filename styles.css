@@ -1042,7 +1042,7 @@ select:focus-visible {
   color: var(--white);
   background:
     linear-gradient(110deg, rgba(20, 31, 28, 0.98), rgba(60, 83, 73, 0.93)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-newsfix") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-newsfix2") center / cover;
 }
 
 .capability-grid {
@@ -1687,14 +1687,14 @@ select:focus-visible {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.34)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-newsfix") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-newsfix2") center / cover;
   content: "";
 }
 
 .page-hero--products::before {
   background:
     linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.35)),
-    url("assets/images/web/hero-forest-cups.webp?v=20261218-newsfix") center / cover;
+    url("assets/images/web/hero-forest-cups.webp?v=20261218-newsfix2") center / cover;
 }
 
 .page-hero--factory::before {
