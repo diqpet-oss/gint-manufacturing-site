@@ -12,7 +12,7 @@
   --line: rgba(47, 125, 104, 0.16);
   --line-light: rgba(255, 255, 255, 0.18);
   --sans: "Manrope", "Noto Sans", "Microsoft YaHei", sans-serif;
-  --serif: "DM Serif Display", "Times New Roman", serif;
+  --serif: "Manrope", "Noto Sans", "Microsoft YaHei", sans-serif;
   --gutter: clamp(20px, 4vw, 64px);
   --header-height: 84px;
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -1042,7 +1042,7 @@ select:focus-visible {
   color: var(--white);
   background:
     linear-gradient(110deg, rgba(20, 31, 28, 0.98), rgba(60, 83, 73, 0.93)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-brightsans") center / cover;
 }
 
 .capability-grid {
@@ -1687,14 +1687,14 @@ select:focus-visible {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.34)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-brightsans") center / cover;
   content: "";
 }
 
 .page-hero--products::before {
   background:
     linear-gradient(90deg, rgba(21, 31, 29, 0.92), rgba(21, 31, 29, 0.35)),
-    url("assets/images/web/hero-forest-cups.webp?v=20261218-lighttheme") center / cover;
+    url("assets/images/web/hero-forest-cups.webp?v=20261218-brightsans") center / cover;
 }
 
 .page-hero--factory::before {
@@ -2649,6 +2649,36 @@ select:focus-visible {
 }
 
 /* Bright theme */
+.hero-copy h1,
+.page-hero h1,
+.closing-copy h2,
+.category-intro h2,
+.product-detail-copy h1,
+.editorial-article-header h1,
+.section-head h2,
+.about-copy h2,
+.capability-copy h2,
+.service-copy h2,
+.sustainability-copy h2,
+.mega-intro h2,
+.article-copy h1,
+.inquiry-modal h2 {
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+
+.serif,
+.capability-stat strong,
+.sustainability-fact strong,
+.timeline-row strong,
+.history-item span,
+.map-card strong {
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
 .eyebrow--light {
   color: var(--navy);
 }
@@ -2738,7 +2768,7 @@ select:focus-visible {
   color: var(--ink);
   background:
     linear-gradient(110deg, rgba(241, 252, 247, 0.96), rgba(206, 240, 228, 0.88)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-brightsans") center / cover;
 }
 
 .capability-copy p,
@@ -2834,13 +2864,13 @@ select:focus-visible {
 .page-hero::before {
   background:
     linear-gradient(90deg, rgba(239, 251, 246, 0.94), rgba(231, 247, 240, 0.62)),
-    url("assets/images/web/hero-forest-collection.webp?v=20261218-lighttheme") center / cover;
+    url("assets/images/web/hero-forest-collection.webp?v=20261218-brightsans") center / cover;
 }
 
 .page-hero--products::before {
   background:
     linear-gradient(90deg, rgba(239, 251, 246, 0.94), rgba(231, 247, 240, 0.58)),
-    url("assets/images/web/hero-forest-cups.webp?v=20261218-lighttheme") center / cover;
+    url("assets/images/web/hero-forest-cups.webp?v=20261218-brightsans") center / cover;
 }
 
 .page-hero--factory::before {
