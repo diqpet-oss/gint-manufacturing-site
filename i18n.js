@@ -79,7 +79,7 @@
     Coolers: "保温箱",
     Drinkware: "饮水器具",
     "Cups & Tumblers": "杯子与随行杯",
-    "480ml Four-Colour Collection": "480ml 四色系列",
+    "500ml Four-Colour Collection": "500ml 四色系列",
     "A manufacturing partner for insulated cups, tumblers and titanium drinkware, with ODM/OEM development, in-house tooling and global supply experience.":
       "面向保温杯、随行杯与纯钛饮水产品的制造伙伴，提供 ODM/OEM 开发、自有模具和全球供应经验。",
     "6 Series": "6 个系列",
@@ -494,7 +494,7 @@
     Coolers: "쿨러",
     Drinkware: "드링크웨어",
     "Cups & Tumblers": "컵 & 텀블러",
-    "480ml Four-Colour Collection": "480ml 4컬러 컬렉션",
+    "500ml Four-Colour Collection": "500ml 4컬러 컬렉션",
     "A manufacturing partner for insulated cups, tumblers and titanium drinkware, with ODM/OEM development, in-house tooling and global supply experience.":
       "보온 컵, 텀블러, 티타늄 드링크웨어를 위한 제조 파트너로 ODM/OEM 개발, 자체 금형, 글로벌 공급 경험을 제공합니다.",
     "6 Series": "6개 시리즈",

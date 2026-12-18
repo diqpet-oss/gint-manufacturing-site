@@ -134,86 +134,86 @@ window.GINT_DATA = {
       "homepage": false
     },
     {
-      "id": "gint-480-snow-white",
-      "name": "480ml Vacuum Tumbler - Snow White",
+      "id": "gint-500-snow-white",
+      "name": "500ml Vacuum Tumbler - Snow White",
       "model": "Series 08 · Snow White",
-      "capacity": "480 ml",
+      "capacity": "500 ml",
       "material": "316L inner / 304 outer stainless steel",
-      "image": "gint-480-snow-white-main",
+      "image": "gint-500-snow-white-main",
       "badges": [
-        "480 ml",
+        "500 ml",
         "Snow white",
         "316L inner"
       ],
-      "description": "A 480 ml vacuum tumbler in snow white, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
+      "description": "A 500 ml vacuum tumbler in snow white, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
-        "gint-480-snow-white-main-detail-1",
-        "gint-480-snow-white-main-detail-2",
-        "gint-480-snow-white-main-detail-3"
+        "gint-500-snow-white-main-detail-1",
+        "gint-500-snow-white-main-detail-2",
+        "gint-500-snow-white-main-detail-3"
       ],
       "homepage": true
     },
     {
-      "id": "gint-480-mint-green",
-      "name": "480ml Vacuum Tumbler - Mint Green",
+      "id": "gint-500-mint-green",
+      "name": "500ml Vacuum Tumbler - Mint Green",
       "model": "Series 08 · Mint Green",
-      "capacity": "480 ml",
+      "capacity": "500 ml",
       "material": "316L inner / 304 outer stainless steel",
-      "image": "gint-480-mint-green-main",
+      "image": "gint-500-mint-green-main",
       "badges": [
-        "480 ml",
+        "500 ml",
         "Mint green",
         "316L inner"
       ],
-      "description": "A 480 ml vacuum tumbler in mint green, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
+      "description": "A 500 ml vacuum tumbler in mint green, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
-        "gint-480-mint-green-main-detail-1",
-        "gint-480-mint-green-main-detail-2",
-        "gint-480-mint-green-main-detail-3"
+        "gint-500-mint-green-main-detail-1",
+        "gint-500-mint-green-main-detail-2",
+        "gint-500-mint-green-main-detail-3"
       ],
       "homepage": true
     },
     {
-      "id": "gint-480-coral-pink",
-      "name": "480ml Vacuum Tumbler - Coral Pink",
+      "id": "gint-500-coral-pink",
+      "name": "500ml Vacuum Tumbler - Coral Pink",
       "model": "Series 08 · Coral Pink",
-      "capacity": "480 ml",
+      "capacity": "500 ml",
       "material": "316L inner / 304 outer stainless steel",
-      "image": "gint-480-coral-pink-main",
+      "image": "gint-500-coral-pink-main",
       "badges": [
-        "480 ml",
+        "500 ml",
         "Coral pink",
         "316L inner"
       ],
-      "description": "A 480 ml vacuum tumbler in coral pink, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
+      "description": "A 500 ml vacuum tumbler in coral pink, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
-        "gint-480-coral-pink-main-detail-1",
-        "gint-480-coral-pink-main-detail-2",
-        "gint-480-coral-pink-main-detail-3"
+        "gint-500-coral-pink-main-detail-1",
+        "gint-500-coral-pink-main-detail-2",
+        "gint-500-coral-pink-main-detail-3"
       ],
       "homepage": true
     },
     {
-      "id": "gint-480-volcanic-black",
-      "name": "480ml Vacuum Tumbler - Volcanic Black",
+      "id": "gint-500-volcanic-black",
+      "name": "500ml Vacuum Tumbler - Volcanic Black",
       "model": "Series 08 · Volcanic Black",
-      "capacity": "480 ml",
+      "capacity": "500 ml",
       "material": "316L inner / 304 outer stainless steel",
-      "image": "gint-480-volcanic-black-main",
+      "image": "gint-500-volcanic-black-main",
       "badges": [
-        "480 ml",
+        "500 ml",
         "Volcanic black",
         "316L inner"
       ],
-      "description": "A 480 ml vacuum tumbler in volcanic black, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
+      "description": "A 500 ml vacuum tumbler in volcanic black, with a 316L stainless steel inner liner and 304 stainless steel outer shell.",
       "category": "drinkware",
       "detailImages": [
-        "gint-480-volcanic-black-main-detail-1",
-        "gint-480-volcanic-black-main-detail-2",
-        "gint-480-volcanic-black-main-detail-3"
+        "gint-500-volcanic-black-main-detail-1",
+        "gint-500-volcanic-black-main-detail-2",
+        "gint-500-volcanic-black-main-detail-3"
       ],
       "homepage": true
     },
@@ -279,7 +279,7 @@ window.GINT_DATA = {
       id: "thailand-factory",
       title: "GINT Thailand Factory Overview",
       date: "21 Apr 2026",
-      image: "gint-480-snow-white-main-detail-1",
+      image: "gint-500-snow-white-main-detail-1",
       excerpt: "A look at the Chon Buri production site supporting drinkware programs in Southeast Asia.",
       body: [
         "GINT's Thailand operation expands the group's manufacturing footprint in Southeast Asia.",
@@ -291,7 +291,7 @@ window.GINT_DATA = {
       id: "trove-brands",
       title: "GINT Visits Trove Brands To Learn About Operations And Team Spaces",
       date: "30 Oct 2026",
-      image: "gint-480-mint-green-main-detail-1",
+      image: "gint-500-mint-green-main-detail-1",
       excerpt: "A team visit focused on consumer brands, operational organization and workplace design.",
       body: [
         "The GINT team visited Trove Brands to study how a consumer-product organization coordinates operations and team spaces.",
@@ -303,7 +303,7 @@ window.GINT_DATA = {
       id: "lodge-cast-iron",
       title: "GINT Visits Lodge Cast Iron In The United States",
       date: "30 Oct 2026",
-      image: "gint-480-coral-pink-main-detail-1",
+      image: "gint-500-coral-pink-main-detail-1",
       excerpt: "A firsthand look at a long-established American housewares manufacturer and its brand experience.",
       body: [
         "The GINT team visited Lodge Cast Iron in the United States to observe manufacturing heritage and brand presentation.",
@@ -315,7 +315,7 @@ window.GINT_DATA = {
       id: "tti-visit",
       title: "GINT General Manager Jim Qiu And Sales Supervisor Kenny Wang Visit TTI",
       date: "30 Oct 2026",
-      image: "gint-480-volcanic-black-main-detail-1",
+      image: "gint-500-volcanic-black-main-detail-1",
       excerpt: "A customer visit focused on collaboration, product planning and future supply opportunities.",
       body: [
         "GINT leadership met with TTI to discuss current programs and future product opportunities.",
