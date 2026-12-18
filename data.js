@@ -279,7 +279,7 @@ window.GINT_DATA = {
       id: "thailand-factory",
       title: "GINT Thailand Factory Overview",
       date: "21 Apr 2026",
-      image: "gint-500-snow-white-main-detail-1",
+      image: "gint-500-snow-white-main",
       excerpt: "A look at the Chon Buri production site supporting drinkware programs in Southeast Asia.",
       body: [
         "GINT's Thailand operation expands the group's manufacturing footprint in Southeast Asia.",
@@ -291,7 +291,7 @@ window.GINT_DATA = {
       id: "trove-brands",
       title: "GINT Visits Trove Brands To Learn About Operations And Team Spaces",
       date: "30 Oct 2026",
-      image: "gint-500-mint-green-main-detail-1",
+      image: "gint-500-mint-green-main",
       excerpt: "A team visit focused on consumer brands, operational organization and workplace design.",
       body: [
         "The GINT team visited Trove Brands to study how a consumer-product organization coordinates operations and team spaces.",
@@ -303,7 +303,7 @@ window.GINT_DATA = {
       id: "lodge-cast-iron",
       title: "GINT Visits Lodge Cast Iron In The United States",
       date: "30 Oct 2026",
-      image: "gint-500-coral-pink-main-detail-1",
+      image: "gint-500-coral-pink-main",
       excerpt: "A firsthand look at a long-established American housewares manufacturer and its brand experience.",
       body: [
         "The GINT team visited Lodge Cast Iron in the United States to observe manufacturing heritage and brand presentation.",
@@ -315,7 +315,7 @@ window.GINT_DATA = {
       id: "tti-visit",
       title: "GINT General Manager Jim Qiu And Sales Supervisor Kenny Wang Visit TTI",
       date: "30 Oct 2026",
-      image: "gint-500-volcanic-black-main-detail-1",
+      image: "gint-500-volcanic-black-main",
       excerpt: "A customer visit focused on collaboration, product planning and future supply opportunities.",
       body: [
         "GINT leadership met with TTI to discuss current programs and future product opportunities.",
